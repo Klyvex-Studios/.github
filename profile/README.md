@@ -54,9 +54,8 @@ That includes automation, diagnostics, APIs, execution environments, CI workflow
 
 | Project | Focus | Direction |
 | --- | --- | --- |
-| **MAVIS** | Gaming platform & gaming intelligence | A growing gaming ecosystem combining community features, platform infrastructure, analytics, and intelligent experiences. |
-| **QUANTYX** | AI orchestration & multi-agent intelligence | The AI backbone powering intelligent workflows, model routing, agents, analysis, sandboxed execution, and gaming-focused assistance. |
-| **Klyvex Shield** | Developer security & incident intelligence | A deterministic-first ecosystem for local security scanning, secure development workflows, runtime telemetry, correlation, and explainable incident detection. |
+| **QUANTYX SDK** | Multi-model AI orchestration & gaming intelligence | Low-latency, multi-repository SDK powering deterministic model routing (`fast`, `balanced`, `reasoning`), automatic provider failover, and real-time game-state inference. |
+| **Klyvex Shield** | Developer security & incident intelligence | A deterministic-first, local-first ecosystem for security scanning, secure development workflows, runtime telemetry, correlation, and explainable incident detection. |
 
 Some Klyvex projects remain in private development while their architecture, security model, and product direction are being validated before wider release.
 
@@ -128,6 +127,6 @@ We are building toward a future where software can become significantly more cap
 
 ### Build boldly. Engineer carefully.
 
-**Klyvex Studios**
+**Klyvex Studios** · [klyvex-studios.tech](https://klyvex-studios.tech) · `founder@klyvex-studios.tech`
 
 </div>
