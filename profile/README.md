@@ -54,8 +54,10 @@ That includes automation, diagnostics, APIs, execution environments, CI workflow
 
 | Project | Focus | Direction |
 | --- | --- | --- |
-| **QUANTYX SDK** | Multi-model AI orchestration & gaming intelligence | Low-latency, multi-repository SDK powering deterministic model routing (`fast`, `balanced`, `reasoning`), automatic provider failover, and real-time game-state inference. |
-| **Klyvex Shield** | Developer security & incident intelligence | A deterministic-first, local-first ecosystem for security scanning, secure development workflows, runtime telemetry, correlation, and explainable incident detection. |
+| **QUANTYX AI** | Real-time AI gaming intelligence & orchestration | Core intelligence platform powering live strategy assistance, performance analytics, patch synthesis, and controlled simulation workflows. |
+| **Klyvex Shield** | Deterministic developer security & incident intelligence | Local-first, zero-dependency ecosystem for static code scanning, PHP/Node runtime correlation, offline OSV/GHSA advisories, and explainable incident detection. |
+| **PaintGuard / VaultGuard 360** | Windows endpoint defense & recovery | Native .NET 8 desktop malware remediation, HMAC-SHA256 DPAPI clean-file baselines, USB immunization, and verified quarantine recovery. |
+| **Cedar Chess** | Offline-resilient 3D interactive gaming | Browser-based 3D chess platform combining Three.js, TypeScript, and Stockfish 19 with automatic local WASM failover and exact Syzygy endgame analysis. |
 
 Some Klyvex projects remain in private development while their architecture, security model, and product direction are being validated before wider release.
 
